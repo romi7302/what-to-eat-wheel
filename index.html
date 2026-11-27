@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What to Eat Wheel — Free Food Picker Wheel</title>
+<meta name="description" content="Can't decide what to eat? Spin the free What to Eat Wheel. 100 real dishes, meal, diet and budget filters, veg and non-veg. No sign-up, no download.">
+<link rel="canonical" href="https://whattoeat-kohl.vercel.app/">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #FAF7F0; color: #222; line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { background: #2B580C; color: #fff; padding: 18px 0; }
+  header .wrap { display: flex; align-items: center; gap: 12px; }
+  .logo { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; flex: none; }
+  .logo svg { display: block; width: 44px; height: 44px; }
+  header h1 { font-size: 22px; letter-spacing: .2px; }
+  header p { font-size: 13px; opacity: .85; }
+  .hero { text-align: center; padding: 56px 0 40px; }
+  .hero h2 { font-size: 40px; line-height: 1.2; color: #2B580C; margin-bottom: 14px; }
+  .hero h2 span { color: #FF5A36; }
+  .hero p { font-size: 18px; max-width: 620px; margin: 0 auto 26px; color: #444; }
+  .cta { display: inline-block; background: #FF5A36; color: #fff; font-size: 19px; font-weight: 700; padding: 14px 34px; border-radius: 999px; text-decoration: none; }
+  .cta:hover { background: #e84a28; }
+  .sub { margin-top: 14px; font-size: 14px; color: #666; }
+  section { padding: 34px 0; }
+  h3 { font-size: 24px; color: #2B580C; margin-bottom: 12px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .step { background: #fff; border: 1px solid #e8e0d0; border-radius: 12px; padding: 18px; }
+  .step b { display: block; font-size: 17px; margin-bottom: 6px; color: #2B580C; }
+  .step p { font-size: 15px; color: #444; }
+  .filters { background: #fff; border: 1px solid #e8e0d0; border-radius: 12px; padding: 20px 22px; }
+  .filters ul { margin-left: 20px; }
+  .filters li { margin: 6px 0; font-size: 16px; }
+  .meals { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .meal { background: #fff; border: 1px solid #e8e0d0; border-radius: 12px; padding: 18px; }
+  .meal h4 { font-size: 18px; color: #2B580C; margin-bottom: 8px; }
+  .meal ul { list-style: none; }
+  .meal li { font-size: 15px; padding: 3px 0; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: middle; }
+  .veg { background: #2B580C; }
+  .nonveg { background: #B3402A; }
+  .legend { font-size: 14px; color: #666; margin-top: 10px; }
+  .why { background: #fff; border: 1px solid #e8e0d0; border-radius: 12px; padding: 20px 22px; }
+  .why ul { margin-left: 20px; }
+  .why li { margin: 6px 0; font-size: 16px; }
+  .final { text-align: center; padding: 20px 0 48px; }
+  .final p { font-size: 17px; margin-bottom: 18px; }
+  footer { background: #2B580C; color: #fff; text-align: center; padding: 22px 0; font-size: 14px; }
+  footer a { color: #FDEF96; }
+  @media (max-width: 640px) {
+    .hero h2 { font-size: 30px; }
+    .steps, .meals { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#2B580C"/><g fill="#ffffff"><ellipse cx="13" cy="35" rx="7" ry="10"/><rect x="10.5" y="45" width="5" height="28" rx="2.5"/><ellipse cx="87" cy="35" rx="7" ry="10"/><rect x="84.5" y="45" width="5" height="28" rx="2.5"/></g><circle cx="50" cy="50" r="30" fill="#ffffff"/><circle cx="50" cy="50" r="22" fill="none" stroke="#F7B71D" stroke-width="3"/><circle cx="50" cy="50" r="7" fill="#FF5A36"/></svg></div>
+    <div>
+      <h1>What to Eat Wheel</h1>
+      <p>Free food-picker wheel &middot; 100 real dishes</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h2>Can&rsquo;t decide <span>what to eat?</span><br>Spin the wheel.</h2>
+    <p>Stuck on breakfast, lunch, dinner or a snack? The What to Eat Wheel picks a real dish for you in seconds &mdash; no sign-up, no download, free to use.</p>
+    <a class="cta" href="https://whattoeat-kohl.vercel.app/">Spin the Wheel &mdash; It&rsquo;s Free</a>
+    <p class="sub">100 real dishes &middot; veg &amp; non-veg &middot; meal, diet and budget filters</p>
+  </div>
+
+  <section>
+    <h3>How it works</h3>
+    <div class="steps">
+      <div class="step"><b>1. Pick your meal</b><p>Choose breakfast, lunch, dinner or snack &mdash; or leave it open and let the wheel decide everything.</p></div>
+      <div class="step"><b>2. Set your filters</b><p>Pick veg or non-veg and a budget that fits your day. The wheel only spins through dishes that match.</p></div>
+      <div class="step"><b>3. Spin and cook</b><p>One spin, one dish. If the pool is empty for your filters, the wheel tells you honestly instead of guessing.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Filter first, then spin</h3>
+    <div class="filters">
+      <ul>
+        <li><b>Meal:</b> Breakfast, Lunch, Dinner or Snack</li>
+        <li><b>Diet:</b> Veg or Non-Veg</li>
+        <li><b>Budget:</b> $ budget-friendly, $$ mid-range, $$$ treat yourself</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h3>A taste of the 100 dishes</h3>
+    <div class="meals">
+      <div class="meal">
+        <h4>Breakfast</h4>
+        <ul>
+          <li><span class="dot veg"></span>Pancakes with Berries</li>
+          <li><span class="dot veg"></span>Avocado Toast</li>
+          <li><span class="dot nonveg"></span>Shakshuka</li>
+          <li><span class="dot veg"></span>Smoothie Bowl</li>
+        </ul>
+      </div>
+      <div class="meal">
+        <h4>Lunch</h4>
+        <ul>
+          <li><span class="dot nonveg"></span>Chicken Shawarma</li>
+          <li><span class="dot veg"></span>Falafel Wrap</li>
+          <li><span class="dot veg"></span>Greek Salad</li>
+          <li><span class="dot nonveg"></span>Chicken Burger</li>
+        </ul>
+      </div>
+      <div class="meal">
+        <h4>Dinner</h4>
+        <ul>
+          <li><span class="dot veg"></span>Margherita Pizza</li>
+          <li><span class="dot nonveg"></span>Spaghetti Bolognese</li>
+          <li><span class="dot nonveg"></span>Chicken Fajitas</li>
+          <li><span class="dot veg"></span>Mushroom Risotto</li>
+        </ul>
+      </div>
+      <div class="meal">
+        <h4>Snack</h4>
+        <ul>
+          <li><span class="dot veg"></span>Hummus &amp; Pita</li>
+          <li><span class="dot veg"></span>Spring Rolls</li>
+          <li><span class="dot veg"></span>French Fries</li>
+          <li><span class="dot nonveg"></span>Chicken Nuggets</li>
+        </ul>
+      </div>
+    </div>
+    <p class="legend"><span class="dot veg"></span> Veg &nbsp;&middot;&nbsp; <span class="dot nonveg"></span> Non-veg &nbsp;&mdash;&nbsp; dish names shown exactly as they appear on the wheel.</p>
+  </section>
+
+  <section>
+    <h3>Why people use it</h3>
+    <div class="why">
+      <ul>
+        <li>It ends the &ldquo;what should I eat?&rdquo; debate in seconds.</li>
+        <li>Every dish is a real dish with real ingredients &mdash; nothing made up.</li>
+        <li>Filters keep the pick honest: only dishes that match your meal, diet and budget.</li>
+        <li>Free to use, no account, no download.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="final">
+    <p>Next time you are stuck, let the wheel decide.</p>
+    <a class="cta" href="https://whattoeat-kohl.vercel.app/">Try the What to Eat Wheel</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A simple companion page for the free tool at<br><a href="https://whattoeat-kohl.vercel.app/">whattoeat-kohl.vercel.app</a></p>
+  </div>
+</footer>
+</body>
+</html>
